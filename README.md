@@ -1,6 +1,6 @@
 # DEPRECATED
 
-> PHPurs checkout: see the [PHP library development guide](https://github.com/0x000000000000000000001/phpurs/blob/main/docs/libraries.md) for the TAST toolchain, FFI conventions and validation commands. This package has no standalone PHP test runner; validate changes through its consuming libraries.
+> PHPurs library: see the [PHP library development guide](https://github.com/0x000000000000000000001/phpurs/blob/main/docs/libraries.md) for FFI conventions and package maintenance guidelines. This package is deprecated and contains no source modules.
 
 `purescript-math` is deprecated. Functions and values from this library are avaliable in the [`purescript-numbers`](https://github.com/purescript/purescript-numbers) and [`purescript-integers`](https://github.com/purescript/purescript-integers) libraries.
 
